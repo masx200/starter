@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm add:*)",
+      "Bash(if not exist \"plugins\" mkdir:*)",
+      "Bash(del:*)"
+    ]
+  }
+}
