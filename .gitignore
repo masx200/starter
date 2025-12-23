@@ -5,7 +5,7 @@
 .nitro
 .cache
 dist
-
+.claude\settings.local.json
 # Node dependencies
 node_modules
 
